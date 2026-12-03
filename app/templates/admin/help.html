@@ -9,7 +9,7 @@
   <p>A page is made of <strong>sections</strong> — empty frames, nothing more. "+ Add Section" (on the live page, while editing) adds a blank frame with no content of its own.</p>
   <ul>
     <li>A section's own toolbar has a <strong>Divide</strong> control to split it into 1–6 side-by-side cells (columns); each cell can itself be split into rows.</li>
-    <li>Content only comes from <strong>Tools</strong>, dragged (or tapped) from the 🧰 Tools panel into a frame or a specific cell — this replaces just that cell, not the whole frame.</li>
+    <li>Content only comes from <strong>Tools</strong>, dragged (or tapped) from the 🧰 Add tab into a frame or a specific cell — this replaces just that cell, not the whole frame.</li>
     <li>Frames/cells are reordered by dragging the ⠿ handle.</li>
     <li>Every section can set its own width (Auto / Full width / Custom %) from its own toolbar, or inherit the site-wide default (Design → Layout).</li>
   </ul>
@@ -33,7 +33,7 @@
     <li><strong>Embed</strong> — raw HTML/script. Only for third-party widgets that need real embed code (a Cal.com booking calendar, a Stripe button) — never for styling or layout, which always has a dedicated tool instead.</li>
     <li><strong>FAQ Content</strong> / <strong>FAQ Reader</strong> — Content holds your questions and answers as one document (shown read-through or folded into rows); a Reader elsewhere shows a chosen set of them, so a wording change follows everywhere it's repeated.</li>
     <li><strong>Search</strong> — a search box that filters whatever on the page has said it is searchable (e.g. FAQ answers).</li>
-    <li><strong>Blog</strong> — shows a blog's posts wherever you drop it.</li>
+    <li><strong>Blog</strong> — shows a blog's posts wherever you drop it, in one of nine layouts (Cards, Two across, Tight grid, Large, Newest featured, Masonry, Picture tiles, Simple list, Alternating rows), with pictures cropped or shown whole.</li>
     <li><strong>Contact Form</strong> — a form visitors write to you with (emailed to your contact address; rate-limited and spam-trapped).</li>
     <li><strong>Contact Info</strong> — your phone, email, address and social row, laid out.</li>
   </ul>
@@ -49,12 +49,16 @@
 
 <div class="card">
   <h2>The Live Page Edit Bar</h2>
-  <p>While logged in and editing, three tabs dock to the right edge of every page:</p>
+  <p>While logged in and editing, five tabs dock to the right edge of every page, each with its name under the icon:</p>
   <ul>
-    <li><strong>💬 AI Assistant</strong> — this chat. It can look at real page/section content and propose edits (nothing is ever applied without you clicking Apply), and can take an attached image (🖼️ button) as visual guidance.</li>
-    <li><strong>🧰 Tools</strong> — the tool palette described above.</li>
-    <li><strong>🎨 Colors</strong> — the active theme/template's colors: pick a curated preset collection, or fine-tune each color under "Customize"; set the page <strong>Background</strong> to any colour (the text and everything else are re-coloured to stay readable on it); and choose corners, composition and depth. Per the currently <em>active</em> template, not a Dashboard setting.</li>
+    <li><strong>💬 Assistant</strong> — this chat. It can look at real page/section content and propose edits (nothing is ever applied without you clicking Apply), and can take an attached image (🖼️ button) as visual guidance.</li>
+    <li><strong>🧰 Add</strong> — the tool palette described above.</li>
+    <li><strong>🎨 Colours</strong> — the active theme/template's colours: pick a ready-made palette and the whole site follows, including text you coloured by hand (<strong>↶ Undo colour change</strong> puts the old colours back), or fine-tune each colour under "Customize". <strong>Page background</strong> sets a colour or a picture behind your pages, for the whole site or one page, and the text and cards stay readable on it. Corners, composition and depth reshape the whole site. Per the currently <em>active</em> template, not a Settings option.</li>
+    <li><strong>🔤 Fonts</strong> — font pairings, and the heading, body and footer fonts.</li>
+    <li><strong>📐 Layout</strong> — choose a template, and where the header, sidebars and footer sit.</li>
   </ul>
+  <p>Click a tool on the page and its toolbar opens above it, in tabs so only one group of settings shows at a time (a Banner has Text, Background, Text box, Portrait and Button; a Gallery has Pictures and Layout; and so on). A row at the foot of the toolbar sets what tools share: Corners, Depth, Colour (for tools with no colour control of their own) and an optional heading. It closes again when you click elsewhere.</p>
+  <p><strong>Apply style to all pages</strong> — banners, cards, blogs and the ready-made blocks (galleries, pricing and so on) have this tick, on by default. Ticked, a style change reaches every other tool of that kind with the tick on, on every page; words and pictures are never shared. Untick it to give that one its own look, and tick it again to take the shared look back. A choice made in the editor always wins over the template's own styling.</p>
   <p class="hint">Drag the small handle in a panel's top-left corner to resize it wider/taller — this is remembered across visits.</p>
   <p>The bar at the very top also has a <strong>screen-size dropdown</strong>
     (Desktop / Laptop / Tablet / Mobile). It narrows the canvas while you edit, and
@@ -65,9 +69,17 @@
 
 <div class="card">
   <h2>Where everything is</h2>
-  <p>The Dashboard is a row of buttons. Each opens its own screen, and the bigger
-    ones group related screens behind tabs along the top.</p>
+  <p>A sidebar runs down the left of every admin screen, in five groups: <strong>Site</strong>
+    (Overview, Design, Blog, Media), <strong>Reach</strong> (Email, Visitors), <strong>Sell</strong>
+    (Commerce), <strong>Manage</strong> (Settings, Connections, Backups, Schedules, Legal pages,
+    Activity) and <strong>You</strong> (Account, Help, Support). The bigger areas group related
+    screens behind tabs along the top.</p>
   <ul>
+    <li><strong>🏠 Overview</strong> &mdash; where the site stands: your pages, published posts
+      and drafts, what visitors see (your site or the maintenance page) and the last backup,
+      with quick actions for the things you do most.</li>
+    <li><strong>⚙️ Settings</strong> &mdash; the site&rsquo;s name, address, favicon, maintenance
+      mode and default section width.</li>
     <li><strong>🎨 Design</strong> &mdash; five tabs.
       <em>Pages</em> adds, renames, reorders and deletes pages and sets the home page.
       <em>Templates</em> is your library of looks: activate one, export it as a .zip,
@@ -78,7 +90,8 @@
       and have the site translated.</li>
     <li><strong>📰 Blog</strong> &mdash; your blogs and every post in them. A blog is a
       named set of posts with its own address; the Blog tool shows one wherever you
-      drop it, on as many pages as you like.</li>
+      drop it, on as many pages as you like, in one of nine layouts with pictures
+      cropped or whole. A post&rsquo;s publish date is a date picker.</li>
     <li><strong>🖼️ Media</strong> &mdash; every picture and file on the site: the ones
       you uploaded or generated, and the ones each installed template brought with it.
       A template&rsquo;s own pictures are marked 🔒 and cannot be deleted here &mdash;
@@ -112,9 +125,9 @@
       required), and where you can switch off the small credit line under your
       footer.</li>
   </ul>
-  <p class="hint">The bar at the very top is the same on every screen while you are signed in
-    &mdash; Dashboard, Account, Media Library, Help, Support, Log out &mdash; on the admin
-    screens and on your live site alike. The number at its right end is the version of
+  <p class="hint">The bar at the very top shows View Site and Log out on the admin screens,
+    and Dashboard, Account, Media Library, Help, Support and Log out while you edit your
+    live site. The number at its right end is the version of
     gmsCms this site runs on; the <strong>Version</strong> tool (Tools &rarr; Navigation)
     puts the same number on the page itself, wherever you drop it.</p>
 

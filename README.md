@@ -66,29 +66,33 @@ step is skippable.
 ## What it does
 
 - **Build on the page** — click text to change it; drag tools (Text, Image,
-  Media, Columns, Table, Menu, Banner, Card, Divider, FAQ, Search, Embed…)
+  Gallery, Media, Columns, Table, Menu, Banner, Card, Divider, FAQ, Search,
+  Embed…)
   onto any page or column. No code, no separate editor.
-- **Style with a click** — a colour palette, font pairings, and corner and
-  shadow styles that reshape the whole site at once, or one section on its
-  own.
+- **Style with a click** — a colour palette (it recolours everything on the
+  site, with an Undo), a background colour or picture for the pages, font
+  pairings, and corner and shadow styles that reshape the whole site at once,
+  or one section on its own. A style you give a banner or card is **applied
+  to all pages** by default, or can be kept for just that one.
 - **AI helpers** — generate a product or banner image from a description,
   ask the built-in assistant to draft or reword content, or generate a
   whole coordinated look (colours, fonts, shape) from a brief or a picture.
   Connect a provider (Gemini, or a local Ollama / Open WebUI) under
-  **Dashboard → 🔌 Connections → AI**; without one, these simply aren't
-  offered.
+  **Connections → AI**; without one, these simply aren't offered.
 - **Start from a template, or your own** — try on any of the 20 built-in
-  looks (your name and details always stay yours), or save your current
-  site as a reusable template.
-- **Blog, newsletter, contact forms** — the newsletter is double opt-in
-  with an unsubscribe link; forms email you.
+  looks (your name and details always stay yours; see the
+  [template gallery](#template-gallery)), or save your current site as a
+  reusable template.
+- **Blog, newsletter, contact forms** — a blog with nine layouts for its
+  posts; the newsletter is double opt-in with an unsubscribe link; forms
+  email you.
 - **Shop with Stripe** — see below.
 - **Bookings** — sell sessions that a buyer books against a Cal.com meeting.
 - **SEO, maintenance mode, legal pages, backups** — all from the admin.
 
 ### Selling things
 
-Add your Stripe secret key — **Dashboard → 🔌 Connections → Stripe**, or
+Add your Stripe secret key — **🔌 Connections → Stripe**, or
 `STRIPE_SECRET_KEY` in `.env` — and the **Commerce** tab opens (Products,
 Orders, Bookings, Store settings). You never touch the Stripe dashboard.
 
@@ -114,6 +118,50 @@ session or download to use. Orders are a cache of Stripe; a keep-from date
 tidies settled old ones and anything can be re-pulled.
 
 ![Orders ledger](docs/screenshots/orders.png)
+
+---
+
+## Template gallery
+
+All 20 built-in looks, as a visitor sees the front page of each. Pick one under
+**Design → Templates**, or from the **Layout** tab while editing. Each comes
+with its own example pages, colours and fonts, and you can change all of it.
+Click a picture for the larger view, with what each template is for.
+
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="docs/templates.md#ash-barn"><img src="docs/screenshots/templates/ash-barn.webp" alt="Ash Barn template" width="230"><br><sub>Ash Barn</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#bakery"><img src="docs/screenshots/templates/bakery.webp" alt="Bakery template" width="230"><br><sub>Bakery</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#business"><img src="docs/screenshots/templates/business.webp" alt="Family Business template" width="230"><br><sub>Family Business</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#clinic"><img src="docs/screenshots/templates/clinic.webp" alt="Clinic / Practice template" width="230"><br><sub>Clinic / Practice</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/templates.md#coaching"><img src="docs/screenshots/templates/coaching.webp" alt="Life Coaching template" width="230"><br><sub>Life Coaching</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#coffee-shop"><img src="docs/screenshots/templates/coffee-shop.webp" alt="Coffee Shop template" width="230"><br><sub>Coffee Shop</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#community"><img src="docs/screenshots/templates/community.webp" alt="Community Group template" width="230"><br><sub>Community Group</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#cv"><img src="docs/screenshots/templates/cv.webp" alt="CV / Resume template" width="230"><br><sub>CV / Resume</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/templates.md#fitness"><img src="docs/screenshots/templates/fitness.webp" alt="Fitness Studio template" width="230"><br><sub>Fitness Studio</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#garage"><img src="docs/screenshots/templates/garage.webp" alt="Garage / Mechanic template" width="230"><br><sub>Garage / Mechanic</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#hair-salon"><img src="docs/screenshots/templates/hair-salon.webp" alt="Hair Salon template" width="230"><br><sub>Hair Salon</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#half-turn"><img src="docs/screenshots/templates/half-turn.webp" alt="Half Turn template" width="230"><br><sub>Half Turn</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/templates.md#harbour-physio"><img src="docs/screenshots/templates/harbour-physio.webp" alt="Harbour Physio template" width="230"><br><sub>Harbour Physio</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#lumen-rooms"><img src="docs/screenshots/templates/lumen-rooms.webp" alt="Lumen Rooms template" width="230"><br><sub>Lumen Rooms</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#personal"><img src="docs/screenshots/templates/personal.webp" alt="Personal / Portfolio template" width="230"><br><sub>Personal / Portfolio</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#restaurant"><img src="docs/screenshots/templates/restaurant.webp" alt="Restaurant template" width="230"><br><sub>Restaurant</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/templates.md#self-help"><img src="docs/screenshots/templates/self-help.webp" alt="Self-Help &amp; Wellness template" width="230"><br><sub>Self-Help &amp; Wellness</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#shop"><img src="docs/screenshots/templates/shop.webp" alt="Shop template" width="230"><br><sub>Shop</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#trades"><img src="docs/screenshots/templates/trades.webp" alt="Trades / Home Services template" width="230"><br><sub>Trades / Home Services</sub></a></td>
+    <td align="center" width="25%"><a href="docs/templates.md#venue"><img src="docs/screenshots/templates/venue.webp" alt="Events Venue template" width="230"><br><sub>Events Venue</sub></a></td>
+  </tr>
+</table>
+
+[All 20 templates, larger, with what each one is for →](docs/templates.md)
 
 ---
 
@@ -199,7 +247,7 @@ Everything lives in three folders next to `docker-compose.yml`:
 | `uploads/` | uploaded pictures and files |
 | `themes/` | installed/saved templates |
 
-Take backups from **Dashboard → Backups** (into `data/backups/`) and copy
+Take backups from **Backups** (into `data/backups/`) and copy
 them **off the server**. Don't copy `data/cms.db` while running (WAL mode —
 it's missing recent writes); the app's backup takes a consistent copy.
 
@@ -217,6 +265,16 @@ docker compose pull && docker compose up -d
 Data lives in the mounted folders, not the image; migrations run at boot.
 Take a backup first. The version + commit shows at the top of every
 signed-in screen.
+
+Every build is also published under a tag naming its exact commit
+(`ghcr.io/rdkmedia0/gmscms:sha-<commit>`), next to `latest`. To update on
+purpose rather than whenever the image is pulled, name that tag in your
+compose file or deployment, and change it when you want the new version.
+
+Version 0.10 adds the **Gallery** tool, which replaces the separate Accordion
+tile in the Add panel (accordions already on a site keep working), and
+reshapes the admin around a sidebar. Both happen on the first start, with no
+step for you.
 
 ---
 
@@ -270,7 +328,7 @@ code is laid out.
    file.
 2. **Walk through setup.** A bar at the top offers a short walk-through —
    the site's name, its look, who's behind it, its web address, and email.
-   Every step is skippable and you can re-run it from the Dashboard. The
+   Every step is skippable and you can re-run it from the Overview. The
    **name** you set is yours permanently; trying on another template later
    changes the look and pages, never your identity.
 3. **Look around.** The site already has a real template on it, so you have
@@ -278,8 +336,9 @@ code is laid out.
 
 **Two ways to work:**
 
-- **The admin** (`/admin`) — Dashboard, Design, Commerce, Email,
-  Connections, Support, Account. Settings and management.
+- **The admin** (`/admin`) — a sidebar to every screen: Overview, Design,
+  Blog, Media, Email, Visitors, Commerce, Settings, Connections and more.
+  Settings and management.
 - **The live page in edit mode** — click **View Site**, and while signed in
   you edit the actual pages: click text to change it, drag tools onto the
   page. An **Editing / Viewing** toggle in the top bar hides the edit chrome
@@ -296,7 +355,7 @@ encrypted, then ignored) — so after first run, use the screens.
 #### Email (SMTP)
 
 Needed for contact-form messages, newsletters, order emails and the
-double-opt-in confirmation. **Dashboard → ✉️ Email → Sending email** (or
+double-opt-in confirmation. **✉️ Email → Sending email** (or
 `SMTP_*` in `.env`):
 
 | Field | What to put |
@@ -313,7 +372,7 @@ email and use its **Preview** — that opens the real rendered mail.
 
 #### Connections — Stripe, Cal.com, AI
 
-**Dashboard → 🔌 Connections.** One page, three cards. After saving a key, use
+**🔌 Connections.** One page, three cards. After saving a key, use
 its **Test connection** button — it makes a real call and reads back something
 from your own account, so a pass proves the key reaches the right place, not
 just that it's well-formed. Keys are encrypted when saved and never shown back
@@ -343,13 +402,13 @@ password sign-in **off** on first boot.
 
 #### Other configuration
 
-- **Site name & tagline, favicon, the site's web address** — Dashboard.
+- **Site name & tagline, favicon, the site's web address** — Settings.
   The web address is learned from your first sign-in; set it explicitly
   only if you set up on one domain and serve on another.
-- **Layout** — site-wide nav / sidebar / footer defaults and default
-  section width (Dashboard).
+- **Layout** — site-wide nav / sidebar / footer defaults (Design →
+  Layout) and the default section width (Settings).
 - **Maintenance mode** — a holding page for visitors while you work; you
-  keep seeing the real site (Dashboard).
+  keep seeing the real site (Settings).
 - **Encryption key** — `data/.encryption_key` decrypts your saved API keys.
   Once live, consider moving it into `ENCRYPTION_KEY` and deleting the file,
   so a copied volume doesn't carry both halves. It is **unrecoverable** —
@@ -359,18 +418,43 @@ password sign-in **off** on first boot.
 
 ### 3. The admin, screen by screen
 
-The **Dashboard** (`/admin`) is a row of buttons. The top bar — on every
-signed-in screen — carries **Dashboard, Account, Media Library, Help,
-Support, Log out**, and the version number at its right end. Anything with
-more than one screen groups them behind **tabs** along the top, and a tab is
-a link (bookmark it, open it in a new window, use Back).
+Every admin screen has a **sidebar** down the left, grouped by what you're
+trying to do: **Site** (Overview, Design, Blog, Media), **Reach** (Email,
+Visitors), **Sell** (Commerce), **Manage** (Settings, Connections, Backups,
+Schedules, Legal pages, Activity) and **You** (Account, Help, Support). The
+screen you're on is highlighted, and on a phone the sidebar folds into one
+**Menu** line. The top bar on admin screens has **View Site**, **Log out**
+and the version number at its right end; while you edit your site it also
+carries Dashboard (the Overview), Account, Media Library, Help and Support.
+Anything with more than one screen groups them behind **tabs** along the
+top, and a tab is a link (bookmark it, open it in a new window, use Back).
 
 Secrets you enter anywhere (SMTP password, Stripe/Cal.com keys, Google
 secret) are **encrypted when saved and never shown back** — a screen tells
 you only whether one is set. Destructive actions (delete, restore, remove
 admin) always ask first.
 
+#### 🏠 Overview
+
+![The Overview screen, with the sidebar, site tiles and quick actions](docs/screenshots/guide/overview.webp)
+
+Where the site stands and what to do next. Tiles show your **pages**, your
+**published posts** (and how many drafts), what **visitors see** (your site,
+or the maintenance holding page) and the **last backup**. **Quick actions**
+start a post, add a page or pictures, change the look, back up or open the
+settings, and below them are your **recent posts** and **pages**. **Edit your
+site** opens the live page.
+
+#### ⚙️ Settings
+
+![The Settings screen, one card for each setting](docs/screenshots/guide/settings.webp)
+
+The site's own details, one card each: **Site name**, **Site address**,
+**Favicon**, **Maintenance mode** and the **Default section width**.
+
 #### 🎨 Design — five tabs
+
+![The Design screen's Pages tab](docs/screenshots/guide/design-pages.webp)
 
 - **Pages** — every page: add, rename, reorder, set public/private, delete.
   Adding a page offers a **layout** to start from (Landing, Blog, FAQ,
@@ -378,7 +462,8 @@ admin) always ask first.
   ordinary page, never a locked "page type". Each page has its own **Layout**
   card (hide the sidebar/footer, override nav for this page only) and an
   **SEO** card (a `meta_description`; blank auto-summarises the page).
-- **Templates** — the look library. **Activate** one to apply its design (and
+- **Templates** — the look library (every built-in one is in the
+  [template gallery](#template-gallery)). **Activate** one to apply its design (and
   optionally its example pages); **Load content** re-loads a template's own
   pages; **Save current site as a new template** captures what's on screen as
   a reusable look; export/delete. Changing a look asks before replacing your
@@ -386,6 +471,8 @@ admin) always ask first.
 - **Layout** — site-wide defaults: the nav style, whether sidebars/footer
   show, and one-click sidebar starting structures (App shell, Documentation,
   Publisher…).
+
+![The Layout tab](docs/screenshots/guide/design-layout.webp)
 - **Theme Generator** — describe your business and AI designs a whole
   coordinated look (colours, fonts, shape) and, if you want, writes the
   pages. It builds a *template* you preview and keep or throw away — nothing
@@ -396,18 +483,30 @@ admin) always ask first.
 
 #### 📰 Blog
 
+![The Blog screen, listing blogs and posts](docs/screenshots/guide/blog.webp)
+
 A blog is a named set of posts (not "the blog page" — a site can have
 several, shown by the Blog tool wherever you drop it). Write, edit, publish
 or schedule posts; a post has a permanent address that never changes when
-pages move. A published post can also be **sent as a newsletter**.
+pages move. The publish date is a date picker, and a published post can
+also be **sent as a newsletter**.
+
+Each Blog tool on a page picks one of **nine layouts** (Cards, Two across,
+Tight grid, Large one per row, Newest featured, Masonry, Picture tiles,
+Simple list, Alternating rows) and whether pictures are **cropped** to a
+tidy shape or shown **whole**.
 
 #### 🖼️ Media
+
+![The Media Library](docs/screenshots/guide/media.webp)
 
 The Media Library: every uploaded picture and file in one place, used by the
 picture-picker on every tool and screen. Upload, search, delete (a delete is
 checked so you can't remove something still in use).
 
 #### 🔌 Connections
+
+![The Connections screen with its three cards](docs/screenshots/guide/connections.webp)
 
 One page, three cards — this is where external services plug in. Adding a
 **Stripe** secret key makes the Commerce tab appear; each card's key is
@@ -423,6 +522,8 @@ tested against the real account when you save.
   Open WebUI with an image backend — Ollama has no image API.)
 
 #### ✉️ Email — four tabs
+
+![The Newsletters tab](docs/screenshots/guide/email.webp)
 
 - **Newsletters** — write one (an ordered set of **blocks** — heading, text,
   picture, button, divider — the canvas you write into *is* the email), then
@@ -468,6 +569,8 @@ Appears once Stripe is connected.
 
 #### ⚖️ Legal pages
 
+![The Legal pages screen](docs/screenshots/guide/legal.webp)
+
 Generates Terms / Refunds / Privacy / Impressum as ordinary editable pages
 from your own details (name, address, country, VAT, cancellation window). It
 writes what's relevant to what you actually sell, onto one **Terms &
@@ -475,6 +578,8 @@ Conditions** page by default (or a page each, needed for a German/Austrian
 Impressum). A starting point, not legal advice.
 
 #### 🕒 Schedules
+
+![The Schedules screen](docs/screenshots/guide/schedules.webp)
 
 Named recurring times ("First Monday", "Monthly") defined once, then picked
 wherever an action needs one — sending a newsletter, publishing a post,
@@ -485,6 +590,8 @@ you (never auto-retried — nothing can tell "the mail server blinked" from
 
 #### 💾 Backups
 
+![The Backups screen](docs/screenshots/guide/backups.webp)
+
 A copy of everything — pages, orders, customers, bookings, pictures, paid
 files. **Back up now** (optionally including pictures, and — off by default —
 the encryption key, only for moving machines), **automatic backups** on a
@@ -494,12 +601,16 @@ Copy the important ones off the server — they live on the same volume.
 
 #### 📈 Visitors
 
+![The Visitors screen](docs/screenshots/guide/visitors.webp)
+
 Anonymous analytics: visits over time, top countries, top pages, for a chosen
 window. No visitor or IP is stored — only per-day/country/page totals; your
 own signed-in views aren't counted; country is resolved from a bundled
 offline database, so nothing leaves the server.
 
 #### 📋 Activity
+
+![The Activity log](docs/screenshots/guide/activity.webp)
 
 A log of everything the site has told you — what a template changed, what was
 removed, what was sent — newest first (the flash messages that used to
@@ -511,7 +622,9 @@ Optional appreciation for a free tool (PayPal, or crypto with QR codes), and
 the one switch for the small "Built with gmsCms" footer credit. Nothing here
 is required and nothing unlocks anything.
 
-#### Account (top bar)
+#### Account (sidebar, under You)
+
+![The Account screen](docs/screenshots/guide/account.webp)
 
 Who can sign in and how — everyone listed has full access. **Change Password**
 (this *is* the reset flow — there's no email-a-link), **Sign-In Method**
@@ -538,9 +651,9 @@ editor.
 - **Sections** are empty frames. **+ Add Section** adds a blank one. A
   frame's toolbar has **Divide** to split it into 1–6 side-by-side **cells**
   (columns); a cell can be split again into rows.
-- **Content comes from tools.** Open the **🧰 Tools** panel (docked on the
-  right edge in edit mode) and drag a tool into a frame or a cell — it fills
-  just that cell. See [the tools](#5-the-tools).
+- **Content comes from tools.** Open the **Add** tab (down the right edge
+  in edit mode) and drag a tool into a frame or a cell — it fills just that
+  cell. See [the tools](#5-the-tools).
 - **Click any text to edit it** in place. The formatting toolbar has
   bold/italic/underline, lists, headings, links, alignment, fonts, colours,
   and insert image / insert icon (a big emoji picker).
@@ -550,29 +663,62 @@ editor.
   ⟲ button resets it).
 - **Sidebars** — up to two vertical rails (left/right) beside the
   header/body/footer. Same tool system; a sidebar holds one section (its
-  Divide stacks rows). Dashboard → **Sidebar layouts** gives one-click
-  starting structures (App shell, Documentation, Publisher, Workspace…).
+  Divide stacks rows). Design → **Layout** gives one-click starting
+  structures (App shell, Documentation, Publisher, Workspace…).
 
-**The three docked panels** (right edge, edit mode):
+**The side tabs** (right edge, edit mode), with a name under each icon:
 
-- **🧰 Tools** — the tools you drag onto the page.
-- **🎨 Colors** — the active template's colour palette (pick a preset or
-  fine-tune each colour), the page **Background** colour (any colour —
-  the text and everything else are re-coloured to stay readable on it),
-  corners, composition and depth. Each restyles the whole site at once.
-- **💬 AI Assistant** — a chat that can look at your real page content and
+![Editing a page, with the side tabs down the right edge](docs/screenshots/guide/editor-page.webp)
+
+- **💬 Assistant** — a chat that can look at your real page content and
   **propose** edits (nothing is applied until you click **Apply**), and can
   take an attached image as guidance.
+- **🧰 Add** — the tools you drag onto the page.
 
-**Styling** is a click, never markup: the Colors panel and font/shape/shadow
-controls reshape the whole site; select one section and use **Selection →
-Corner** to shape just that one.
+![The Add tab, listing the tools](docs/screenshots/guide/editor-add.webp)
+
+- **🎨 Colours** — the active template's colours. Pick a ready-made palette
+  and the whole site follows, including text you coloured by hand;
+  **↶ Undo colour change** puts the old colours back. Save your own palettes,
+  or set each colour yourself under **Customize**. **Page background** puts a
+  colour or a picture behind your pages, for the whole site or one page, and
+  text and cards stay readable on it. Corners, composition and depth reshape
+  the whole site at once.
+
+![The Colours tab, with palettes and the page background](docs/screenshots/guide/editor-colours.webp)
+
+- **🔤 Fonts** — font pairings, and the heading, body and footer fonts.
+- **📐 Layout** — choose a template, and where the header, sidebars and
+  footer sit.
+
+**Tool toolbars.** Click a tool on the page and its toolbar opens above it,
+split into tabs so only one group of settings shows at a time. A Banner has
+Text, Background, Text box, Portrait and Button; a Card has Text, Style,
+Picture and Button; the Menu has Items, Style, Layout and Colours; a Gallery
+has Pictures and Layout; a Blog has Posts and Layout. The tab you used last is
+remembered. A row at the foot of the toolbar holds what tools share:
+**Corners**, **Depth**, **Colour** (for tools with no colour control of their
+own) and an optional heading. The toolbar closes
+again when you click elsewhere.
+
+![A banner's toolbar, with its tabs and the Apply style to all pages tick](docs/screenshots/guide/editor-banner.webp)
+
+**Apply style to all pages.** Banners, cards, blogs and the ready-made blocks
+(galleries, pricing and so on) have this tick, on by default. While it's ticked, changing the style of
+one changes every other tool of that kind with the tick on, on every page —
+words and pictures are never shared. Untick it to give that one its own look,
+and tick it again to take the shared look back.
+
+**Styling** is a click, never markup: the Colours and Fonts tabs reshape the
+whole site, and a selected section's own **Corners**, **Depth** and **Colour**
+controls change just that one. A choice made here always wins over the
+template's own styling.
 
 ---
 
 ### 5. The tools
 
-Drag any of these from the **🧰 Tools** panel onto a page frame or cell.
+Drag any of these from the **Add** tab onto a page frame or cell.
 
 | Tool | What it is / does |
 |---|---|
@@ -587,15 +733,16 @@ Drag any of these from the **🧰 Tools** panel onto a page frame or cell.
 | **Banner** | A background image with an overlay headline and text, an optional shape mask, and an AI **✨ Generate** button. |
 | **Card** | A coloured/shaped block you write text over, with an optional custom colour or AI-generated image. |
 | **Divider** | A styled horizontal rule (line style, width, spacing, colour). |
-| **Image Accordion** | Five picture panels shown as hover-to-expand Panels, a Carousel, or a Masonry grid, with an optional click-to-enlarge popup. |
+| **Gallery** | Your pictures in twelve layouts — grid, masonry, rows, feature, carousel, slideshow, tiles, polaroids, stacked, expanding panels, cover flow or a deck — with size, fit and click-to-enlarge options, captions typed on the page, and an AI **✨ Generate** button. It replaces the Accordion tile; accordions already on a site keep working. |
 | **Video Gallery** | A grid of YouTube clips (a link + optional caption each), set in its own form. |
 | **HTML / Embed** | Raw embed code — **only** for real third-party widgets (a Cal.com calendar, a Stripe button). Not for styling or layout; those have proper tools. |
 | **FAQ** | Questions and answers written as one document, shown read-through or folded into rows. A separate **FAQ Reader** can mirror a chosen set elsewhere. |
 | **Search** | A search box that filters whatever on the page is searchable (e.g. FAQ answers). |
-| **Blog** | Shows a blog's posts. Choosing "Blog" when adding a page starts one for you. |
+| **Blog** | Shows a blog's posts in one of nine layouts, with pictures cropped or whole. Choosing "Blog" when adding a page starts one for you. |
 | **Contact form** | A form visitors write to you with (emailed to your contact-to address; rate-limited and spam-trapped). |
 | **Contact info** | Your address / phone / email / socials, laid out. |
 | **Language switcher** | Links between translated versions of the site. |
+| **Site name** / **Version** | The site's own name and the gmsCms version it runs on, filled in when the page is drawn. |
 
 **Content blocks** (ready-made, filled in via a form — never by editing
 markup): **Pricing** tiers, **Testimonial**, **Stats**, **Logos**,
@@ -618,9 +765,10 @@ app/
   routes/
     admin/            # the admin Blueprint (a package, not one file)
       __init__.py     #   shared state: settings getters, layout, tools
-      dashboard.py    #   Dashboard + Design tabs + theme generator
+      dashboard.py    #   Overview, Settings, Design tabs, theme generator
+      backgrounds.py  #   page background colour and picture
       pages.py        #   page / blog-post CRUD, per-page layout
-      sections.py     #   sections, columns, banners, cards, the Tools panel
+      sections.py     #   sections, columns, banners, cards, the Add panel
       templates.py    #   template colours / activate / delete, packages
       settings.py     #   site/email/AI/commerce settings, admins
       assistant_routes.py  # AI assistant chat / apply
@@ -634,9 +782,13 @@ app/
     blocks.py         # the declared content blocks (pricing, stats, …)
     scheduling.py, newsletter.py, subscribers.py, email_layouts.py  # email
     legal.py, seo.py, maintenance.py, site.py, palette.py, menu.py
+    shared_style.py   # "Apply style to all pages"
+    colour_choice.py, recolour.py, page_background.py   # palette roles, recolour + undo, backgrounds
+    filecache.py      # cached theme-folder reads
   data/templates/<slug>/   # the 20 built-in template packages (authored form)
   templates/          # Jinja: admin/, partials/, public/, prompts/*.j2
   static/             # css/, js/ (js/admin/ for admin panels), fonts/
+  docs/               # screenshots (docs/screenshots/), the template gallery
   db.py, crypto.py, mailer.py, ai_image.py, bootstrap.py, csrf.py
 tools/                # checkers (parity, fresh_install, …), dev-only
 ```
