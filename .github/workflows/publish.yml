@@ -3,8 +3,8 @@
 #  cheap VPS a small site runs on is as likely to be arm64 as amd64 and
 #  discovering that on the host is discovering it too late.
 #
-#  The package is PRIVATE, like the repository. A host pulls it with a
-#  token — see README.md, "Run the published image".
+#  The package is public, like the repository: anyone can pull it, see
+#  README.md, "Install".
 name: Publish the image
 
 on:
@@ -59,6 +59,10 @@ jobs:
           context: .
           platforms: linux/amd64,linux/arm64
           push: true
+          #  No build record attached to the image. It copies in the whole
+          #  triggering event, including the pusher's email address.
+          provenance: false
+          sbom: false
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           #  So the running app can say which commit it is (app/version.py)
